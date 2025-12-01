@@ -4,7 +4,7 @@
 
 params.outdir = 'results'
 params.genome_size = '12m'
-params.shared_outdir = '../shared_resources'
+params.shared_outdir = '../../shared_resources'
 
 // Parse config.csv to get reads_file and subsample
 def parseConfig(csv_file) {
